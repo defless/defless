@@ -7,7 +7,7 @@
 
 # Hi, Hola, Bonjour, こんにちは 👋
 
-I'm a web developer but above all a very curious guy with a weird passion for C15 (french grandpa's car 🚐) & food !
+I'm a product enginneer but above all a very curious guy with a weird passion for C15 (french grandpa's car 🚐) & food !
 
 ## What I'm doing ? 🔥
 
@@ -15,7 +15,9 @@ Curently working at [@p3ol](https://github.com/p3ol) in Bordeaux with some stran
 
 ## What are my skills ? 🤔
 
-I like to qualify myself as a Typescript adventurer, a NextJs slayer, a NodeJs lover and a bunch of other things that you wouldn't expect ... 🧑‍💻
+~~I like to qualify myself as a Typescript adventurer, a NextJs slayer, a NodeJs lover and a bunch of other things that you wouldn't expect ... 🧑‍💻~~
+
+LAAAAAME I'm now focusing on developing powerful and efficient agentic frameworks and product features. 
 
 ## How to contact me ? 🔮
 
